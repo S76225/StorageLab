@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CSM3123 Storage Lab"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnTask2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Task 2: Internal, Cache &amp; External Files" />
+
+    <Button
+        android:id="@+id/btnTask3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Task 3: Shared Storage (Photo Picker, SAF &amp; MediaStore)" />
+
+    <Button
+        android:id="@+id/btnTask4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Task 4: Key-Value Storage (SharedPreferences)" />
+
+    <Button
+        android:id="@+id/btnTask5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Task 5: SQLite Database (CRUD)" />
+
+    <Button
+        android:id="@+id/btnTask6"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Task 6: Room Database (Jetpack)" />
+
+</LinearLayout>
